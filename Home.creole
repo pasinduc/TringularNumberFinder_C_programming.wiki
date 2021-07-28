@@ -1,0 +1,7 @@
+Welcome to the TringularNumberFinder_C_programming wiki!
+
+this codes help you to get some triangular numbers for given range .! and i tried my best, if i did some mistake on the codes please let me know
+thank you 
+
+https://github.com/pasinduc
+![vs code output](https://drive.google.com/file/d/1mXn-8jmGSzRGavST3dsWMosbJ_9V8RFR/view?usp=sharing)
